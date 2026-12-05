@@ -2,6 +2,8 @@
 
 A playable 3D driving game built with Three.js, TypeScript, React, and Vite. Drive an iconic blue-and-white Ethiopian share taxi (*minibus*) along a real OpenStreetMap-mapped routes in **Merkato, Addis Ababa**, picking up and dropping off passengers at mapped stops near **St. Raguel Church**, **Cinema Ras**, **Anwar Grand Mosque**, **Gojam Berenda**, and **Autobis Tera**.
 
+**Live site:** https://merkato-minibus.netlify.app/
+
 ---
 
 ## Play the included edition
